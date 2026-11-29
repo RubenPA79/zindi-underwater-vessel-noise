@@ -1,7 +1,7 @@
 # Detecting controlled vessel-passage additions in South African hydrophone records
 
 **Zindi — Underwater Vessel Noise Challenge (French Embassy in South Africa)**
-Team entry: RubenPA · public leaderboard 0.7861 (rank 329 of 509 at time of writing)
+Team entry: RubenPA · public leaderboard 0.7861
 
 ## 1. What the task asks, and what we found
 
