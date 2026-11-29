@@ -244,6 +244,32 @@ does not support a traffic interpretation of the map — which is itself worth
 reporting, and it is why we keep describing these values as relative ambient
 activity rather than shipping pressure.
 
+### Three real cases, read carefully
+
+The map is easier to judge with concrete site-months in front of you.
+
+**Bird Island, September 2022: 138.6 dB, up 25.3 dB on the previous month.** No
+merchant passage adds 25 dB to a monthly median in the low bands: a ship a few
+hundred metres away is loud for minutes, not for 30 days. The same site in June
+2024 reads 93.1 dB, **down 45.5 dB** from May. In both cases the bay did not
+change; the recorder, the gain or the mooring did.
+
+**Richards Bay, October 2020: +31.1 dB**, the largest rise in the site with the
+most data (54 months, 1.0 million minutes); October one year earlier, −20.4 dB. A
+port whose traffic doubled and then halved in consecutive Octobers is not what the
+AIS series shows, where density is steady around 714 vessels.
+
+**Saldanha Bay: 82.4 dB median, last of ten sites**, despite being an iron-ore
+terminal with heavy traffic. A genuine 20 dB difference against Algoa Bay is
+implausible; a recorder difference is not.
+
+The pattern is consistent: the cross-site axis mixes acoustics with instrument
+gain, and step changes of 20–45 dB appear in single months. This is why the figure
+carries its caveat on the image itself, why we report a relative ranking instead of
+a pressure field, and why we would not publish a physical pressure map from these
+data without the calibration records. The within-site monthly anomaly is the part
+we would defend, after removing those steps.
+
 ## 8. Cross-check against AIS vessel density
 
 ![AIS versus activity](figures/ais_vs_activity.png)
